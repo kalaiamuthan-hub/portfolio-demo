@@ -1,0 +1,21 @@
+{
+  "name": "YOUR NAME — Short-Form Video Editor",
+  "short_name": "YOUR BRAND",
+  "description": "Generic 9:16 Instagram Reels and Shorts video editing demo portfolio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EBE9E1",
+  "theme_color": "#E43D12",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

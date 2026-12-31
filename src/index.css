@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #EBE9E1;
+    color: #241C1A;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #EBE9E1;
+    color: #241C1A;
+    overflow-x: hidden;
+    margin: 0;
+  }
+}
+
+/* Bold vermilion editorial scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #E2DFD5;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(228, 61, 18, 0.45);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E43D12;
+}
+
+.font-editorial {
+  font-family: 'Newsreader', Georgia, serif;
+}
+
+.timecode {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle 3D orbital frame rotations */
+@keyframes orbit-tilt {
+  from {
+    transform: rotateX(68deg) rotateZ(0deg);
+  }
+  to {
+    transform: rotateX(68deg) rotateZ(360deg);
+  }
+}
+
+@keyframes orbit-tilt-reverse {
+  from {
+    transform: rotateX(64deg) rotateY(-22deg) rotateZ(360deg);
+  }
+  to {
+    transform: rotateX(64deg) rotateY(-22deg) rotateZ(0deg);
+  }
+}
+
+/* Gentle continuous 3D float for mobile & desktop visibility */
+@keyframes float-3d-gentle {
+  0%,
+  100% {
+    transform: rotateX(3.5deg) rotateY(-3deg) translateY(0px);
+  }
+  50% {
+    transform: rotateX(5.5deg) rotateY(3deg) translateY(-6px);
+  }
+}
+
+/* Smooth infinite editorial ticker */
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-orbit-tilt {
+  animation: orbit-tilt 18s linear infinite;
+}
+
+.animate-orbit-tilt-reverse {
+  animation: orbit-tilt-reverse 24s linear infinite;
+}
+
+.animate-float-3d-gentle {
+  animation: float-3d-gentle 6.2s ease-in-out infinite;
+}
+
+.animate-marquee {
+  animation: marquee-scroll 26s linear infinite;
+}
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle smooth content reveal when switching services */
+@keyframes service-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-service-reveal {
+  animation: service-reveal 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.paper-texture {
+  background-image: radial-gradient(rgba(36, 28, 26, 0.08) 0.75px, transparent 0.75px);
+  background-size: 22px 22px;
+}
+
+/* Hollow editorial stroke type for 3D echo depth */
+.text-stroke-vermilion {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(228, 61, 18, 0.24);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
